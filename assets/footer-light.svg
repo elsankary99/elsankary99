@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 100" role="img"><title>Thanks for stopping by</title>
+<rect x="1" y="1" width="898" height="98" rx="17" fill="#f2f8ff" stroke="#e2eeff" stroke-width="2"/>
+<path d="M795 1H882Q899 1 899 18V82Q899 99 882 99H743Z" fill="#e2eeff"/>
+<path d="M822 36l-12 12 12 12m24-24 12 12-12 12m-8-29-9 34" fill="none" stroke="#1762b3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>
+<rect x="23" y="25" width="27" height="3" rx="1.5" fill="#1762b3"/>
+<text x="23" y="55" fill="#102440" font-family="system-ui, sans-serif" font-weight="700" font-size="27">Thanks for stopping by</text>
+<text x="24" y="80" fill="#39577d" font-family="system-ui, sans-serif" font-size="15">Ahmed Ibrahim · @elsankary99</text>
+</svg>

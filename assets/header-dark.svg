@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 154" role="img"><title>Ahmed Ibrahim</title>
+<rect x="1" y="1" width="898" height="152" rx="17" fill="#0d1728" stroke="#162847" stroke-width="2"/>
+<path d="M795 1H882Q899 1 899 18V136Q899 153 882 153H743Z" fill="#162847"/>
+<path d="M822 55.44l-12 12 12 12m24-24 12 12-12 12m-8-29-9 34" fill="none" stroke="#73bbff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>
+<rect x="23" y="25" width="27" height="3" rx="1.5" fill="#73bbff"/>
+<text x="23" y="84" fill="#f1f6ff" font-family="system-ui, sans-serif" font-weight="700" font-size="50">Ahmed Ibrahim</text>
+<text x="24" y="122" fill="#aec6e8" font-family="system-ui, sans-serif" font-size="23">Senior Flutter Developer · Android &amp; iOS</text>
+</svg>
